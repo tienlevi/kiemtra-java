@@ -53,21 +53,6 @@ public class Triangle implements IShape {
         return center.distanceTo(p);
     }
 
-    @Override
-    public void move(double dx, double dy) {
-
-    }
-
-    @Override
-    public void rotate(double angle) {
-
-    }
-
-    @Override
-    public void zoom(double ratio) {
-
-    }
-
 
     @Override
     public Point getCenter() {
